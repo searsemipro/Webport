@@ -5,23 +5,38 @@
     "email": ""
   },
   "projects": [
-    
-    {
+        {
       "title": "ROEN Clothing",
-      "type": "Branding Website",
+      "type": "UX/UI Design, WebDev",
       "year": "2025",
-      "description": "A responsive branding website with a minimal visual style.",
-      "image": "images/roen-portfolio-cover-hiend.png"
+      "description": "Brand website for a clothing label, with a clean editorial look that puts the products first.",
+      "image": "images/project1.jpg"
     },
 
     {
       "title": "Business Core Website",
-      "type": "Business Website",
-      "year": "2025",
-      "description": "A responsive business website with a minimal visual style.",
-      "image": "images/maincore-portfolio-cover.png"
+      "type": "UX/UI Design, WebDev",
+      "year": "2026",
+      "description": "Corporate website with a clear structure that presents services and makes it easy for clients to get in touch.",
+      "image": "images/project2.jpeg"
     },
-  
+
+    {
+      "title": "Rebuild Business Website",
+      "type": "UX/UI Design, WebDev",
+      "year": "2026",
+      "description": "Redesign of an existing business site with simpler navigation, a modern layout and mobile-friendly pages.",
+      "image": "images/project3.jpeg"
+    },
+
+    {
+      "title": "iStock - ERP Warehouse",
+      "type": "UX/UI Design, Wireframe",
+      "year": "2026",
+      "description": "UX/UI design and wireframing for an ERP warehouse management system, focusing on efficiency and user experience.",
+      "image": "images/project4.jpg"
+    },
+
     {
       "placeholder": true
     }
